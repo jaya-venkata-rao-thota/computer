@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn Computer Science with Venkat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>Let's Learn Computer Science</h1>
+      <p>Select a topic below to dive deeper 👇</p>
+      <button id="loginBtn">Login</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card" onclick="location.href='computer.html'">
+      <h2>🖥️ What is a Computer?</h2>
+    </div>
+    <div class="card" onclick="location.href='programming.html'">
+      <h2>💡 What is Programming?</h2>
+    </div>
+    <div class="card" onclick="location.href='python.html'">
+      <h2>🐍 Learn Python</h2>
+    </div>
+    <div class="card" onclick="location.href='java.html'">
+      <h2>☕ Learn Java</h2>
+    </div>
+    <div class="card" onclick="location.href='web.html'">
+      <h2>🌐 Web Development</h2>
+    </div>
+    <div class="card" onclick="location.href='db.html'">
+      <h2>🗄️ Databases</h2>
+    </div>
+    <div class="card" onclick="location.href='alg.html'">
+      <h2>⚙️ Algorithms</h2>
+    </div>
+    <div class="card" onclick="location.href='ai.html'">
+      <h2>🤖 Artificial Intelligence</h2>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Venkat's CS Website | Keep Exploring & Keep Learning
+  </footer>
+
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login</h2>
+      <form>
+        <input type="text" placeholder="Username" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('loginModal');
+    const btn = document.getElementById('loginBtn');
+    const span = document.getElementsByClassName('close')[0];
+
+    btn.onclick = () => modal.style.display = 'block';
+    span.onclick = () => modal.style.display = 'none';
+    window.onclick = event => {
+      if (event.target == modal) modal.style.display = 'none';
+    };
+  </script>
+</body>
+</html>
